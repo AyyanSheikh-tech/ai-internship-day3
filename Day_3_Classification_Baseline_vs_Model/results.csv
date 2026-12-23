@@ -1,0 +1,3 @@
+model,correct_of_39,test_accuracy
+Baseline (majority class),28,0.7179
+Logistic Regression,28,0.7179
